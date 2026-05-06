@@ -1,0 +1,27 @@
+# Ignore dependency directories
+node_modules/
+vendor/
+
+# Ignore large build artifacts from Flutter (we have copies in BE/public)
+FE/build/
+FE/.dart_tool/
+FE/.packages
+FE/.flutter-plugins
+FE/.flutter-plugins-dependencies
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore Laravel environment and cache (but not the public folder)
+BE/.env
+BE/storage/*.key
+BE/storage/framework/cache/data/*
+BE/storage/framework/sessions/*
+BE/storage/framework/testing/*
+BE/storage/framework/views/*
+BE/bootstrap/cache/*
+
+# Make sure we INCLUDE the builds in BE/public
+!BE/public/web/
+!BE/public/downloads/

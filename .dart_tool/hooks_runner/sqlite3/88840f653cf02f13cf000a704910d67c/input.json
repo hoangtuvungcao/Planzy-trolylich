@@ -1,0 +1,26 @@
+{
+  "assets": {},
+  "config": {
+    "build_asset_types": [
+      "code_assets/code"
+    ],
+    "extensions": {
+      "code_assets": {
+        "c_compiler": {
+          "ar": "/home/vantrong/Downloads/github/demo/.local-linux-toolchain/llvm-ar",
+          "cc": "/home/vantrong/Downloads/github/demo/.local-linux-toolchain/clang",
+          "ld": "/home/vantrong/Downloads/github/demo/.local-linux-toolchain/ld"
+        },
+        "link_mode_preference": "dynamic",
+        "target_architecture": "x64",
+        "target_os": "linux"
+      }
+    },
+    "linking_enabled": true
+  },
+  "out_dir_shared": "/home/vantrong/Downloads/github/demo/.dart_tool/hooks_runner/shared/sqlite3/build/",
+  "out_file": "/home/vantrong/Downloads/github/demo/.dart_tool/hooks_runner/sqlite3/88840f653cf02f13cf000a704910d67c/output.json",
+  "package_name": "sqlite3",
+  "package_root": "/home/vantrong/.pub-cache/hosted/pub.dev/sqlite3-3.1.6/",
+  "user_defines": {}
+}

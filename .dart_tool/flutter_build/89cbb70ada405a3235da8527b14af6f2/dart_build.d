@@ -1,0 +1,1 @@
+ /home/vantrong/Downloads/github/demo/.dart_tool/flutter_build/89cbb70ada405a3235da8527b14af6f2/dart_build_result.json:  /home/vantrong/Downloads/github/demo/.dart_tool/package_config.json /home/vantrong/Downloads/github/demo/pubspec.yaml /home/vantrong/develop/flutter/bin/cache/dart-sdk/version

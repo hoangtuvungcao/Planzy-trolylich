@@ -1,0 +1,2 @@
+#!/bin/sh
+exec /usr/lib/llvm-18/bin/clang++ -B/usr/bin "$@"

@@ -1,0 +1,29 @@
+{
+  "assets": {},
+  "config": {
+    "build_asset_types": [
+      "code_assets/code"
+    ],
+    "extensions": {
+      "code_assets": {
+        "android": {
+          "target_ndk_api": 24
+        },
+        "c_compiler": {
+          "ar": "/home/vantrong/Android/Sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/llvm-ar",
+          "cc": "/home/vantrong/Android/Sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/clang",
+          "ld": "/home/vantrong/Android/Sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin/ld.lld"
+        },
+        "link_mode_preference": "dynamic",
+        "target_architecture": "arm64",
+        "target_os": "android"
+      }
+    },
+    "linking_enabled": true
+  },
+  "out_dir_shared": "/home/vantrong/Downloads/github/demo/.dart_tool/hooks_runner/shared/sqlite3/build/",
+  "out_file": "/home/vantrong/Downloads/github/demo/.dart_tool/hooks_runner/sqlite3/ca3fae983cf882010a6f867310b64392/output.json",
+  "package_name": "sqlite3",
+  "package_root": "/home/vantrong/.pub-cache/hosted/pub.dev/sqlite3-3.1.6/",
+  "user_defines": {}
+}
