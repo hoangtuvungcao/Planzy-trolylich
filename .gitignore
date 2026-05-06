@@ -2,12 +2,15 @@
 node_modules/
 vendor/
 
-# Ignore large build artifacts from Flutter (we have copies in BE/public)
-FE/build/
-FE/.dart_tool/
-FE/.packages
-FE/.flutter-plugins
-FE/.flutter-plugins-dependencies
+# Ignore large build artifacts from Flutter
+build/
+.dart_tool/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+.local-linux-toolchain
+.pub-cache/
+.pub/
 
 # Ignore OS files
 .DS_Store
