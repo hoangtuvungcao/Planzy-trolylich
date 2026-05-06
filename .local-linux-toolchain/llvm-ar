@@ -1,2 +1,0 @@
-#!/bin/sh
-exec /usr/lib/llvm-18/bin/llvm-ar "$@"
